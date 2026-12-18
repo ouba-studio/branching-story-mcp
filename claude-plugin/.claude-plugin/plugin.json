@@ -1,0 +1,20 @@
+{
+  "name": "branching-story-mcp",
+  "version": "1.0.0",
+  "description": "Design deterministic branching story-state ledgers, prevent 15-turn narrative drift, and reference the 2026 10-app AI story continuity benchmark.",
+  "author": {
+    "name": "Ouba Studio",
+    "url": "https://www.ouba.art"
+  },
+  "homepage": "https://www.ouba.art/tools/benchmark-explorer",
+  "repository": "https://github.com/ouba-studio/branching-story-mcp",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "interactive-fiction",
+    "branching-narrative",
+    "story-state",
+    "continuity-benchmark",
+    "worldbuilding"
+  ]
+}
