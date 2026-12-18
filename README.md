@@ -1,5 +1,7 @@
 # branching-story-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ouba-studio-branching-story-mcp-faf53a58/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ouba-studio-branching-story-mcp-faf53a58)
+
 <!-- mcp-name: io.github.ouba-studio/branching-story-mcp -->
 
 **A zero-dependency Model Context Protocol server that gives AI agents a deterministic
